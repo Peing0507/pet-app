@@ -1,0 +1,88 @@
+```html
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ペット管理アプリ</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>🐾 ペット管理アプリ</h1>
+        <p>大切なペットの情報を管理しましょう！</p>
+    </header>
+
+    <main>
+
+        <!-- 登録フォーム -->
+        <section class="form-area">
+
+            <h2>ペット登録</h2>
+
+            <input
+                type="text"
+                id="name"
+                placeholder="名前">
+
+            <select id="type">
+                <option value="">種類を選択</option>
+                <option value="犬">犬</option>
+                <option value="猫">猫</option>
+                <option value="うさぎ">うさぎ</option>
+                <option value="鳥">鳥</option>
+                <option value="その他">その他</option>
+            </select>
+
+            <input
+                type="number"
+                id="age"
+                placeholder="年齢">
+
+            <input
+                type="number"
+                id="weight"
+                placeholder="体重(kg)"
+                step="0.1">
+
+            <textarea
+                id="memo"
+                placeholder="メモ"></textarea>
+
+            <button id="addBtn">
+                登録
+            </button>
+
+        </section>
+
+        <!-- 検索 -->
+        <section class="search-area">
+
+            <input
+                type="text"
+                id="search"
+                placeholder="名前で検索">
+
+        </section>
+
+        <!-- 一覧 -->
+        <section>
+
+            <h2>登録済みペット</h2>
+
+            <div id="petList"></div>
+
+        </section>
+
+    </main>
+
+    <script type="module" src="./dist/main.js"></script>
+
+</body>
+
+</html>
+```
